@@ -5,7 +5,7 @@ Stages are ship gates. Do not start N+1 until N's exit is green. Spec: [BUILD_SP
 | Stage | Name | Gate | Issue |
 |---|---|---|---|
 | **0** ✓ | Foundations | CI + quota denies over-limit; ADR + secrets | [#1](https://github.com/SM260845/handle/issues/1) **done** |
-| 1 | Registry | Claim unique + rate limited | [#2](https://github.com/SM260845/handle/issues/2) |
+| **1** ✓ | Registry | Claim unique + rate limited | [#2](https://github.com/SM260845/handle/issues/2) **done** |
 | 2 | MicroVM | Cold start ≤ 8s P95 + idle suspend | [#3](https://github.com/SM260845/handle/issues/3) |
 | 3 | Storage | Quota reject | [#4](https://github.com/SM260845/handle/issues/4) |
 | 4 | Mail | Round-trip + send cap | [#5](https://github.com/SM260845/handle/issues/5) |

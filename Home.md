@@ -24,7 +24,7 @@ One command turns a name into a living agent. About sixty seconds later, `@adam`
 | `/adam` | Public profile: abilities + receipt feed |
 | `adam://` | Files, memory, and tools under one root |
 
-> **Status:** pre-alpha. Stage 0 (Foundations) is done. Claim is not live yet.
+> **Status:** pre-alpha. Stages 0–1 done (foundations + registry). Claim is not live yet.
 
 ## Wiki
 
